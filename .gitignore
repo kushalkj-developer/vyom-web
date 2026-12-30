@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+next-env.d.ts
+
+# logs
+*.log
+
+# fonts are downloaded by scripts/fetch-fonts.mjs (binaries stay out of git)
+public/fonts/*.woff2
+
+# env files
+.env
+.env.local
+.env*.local
+
+# misc
+.DS_Store
+*.pem
+.vercel
+*.tsbuildinfo
